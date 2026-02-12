@@ -15,7 +15,7 @@ from prompts import (
 
 from tools import get_course_recommendations, get_course_details
 
-user_id = 'vpothapr'
+user_id = 'jbudigin'
 user_context = 'The current user_id is ' + user_id
 
 # Get model name from environment variable
